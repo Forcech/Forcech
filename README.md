@@ -1,4 +1,5 @@
-Claude Code boost
+<img width="800" height="359" alt="claude-banner" src="https://github.com/user-attachments/assets/0e0ebc12-9f66-4b05-b2a2-d2262a79527f" />
+
 
 
 
